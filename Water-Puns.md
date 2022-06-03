@@ -1,8 +1,8 @@
 when does it start to rain money?
-~when there's a change in the weather.~
+<sub>when there's a change in the weather.</sub>
 
 why are oceans so meticulous?
-~they like to be pacific.~
+<sub>they like to be pacific.</sub>
 
 why does water never laugh at jokes?
-~it's not a fan of dry humor~
+<sub>it's not a fan of dry humor</sub>
