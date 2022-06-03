@@ -1,2 +1,2 @@
-[link](google.com)   **|**   [link2](google.com)
+[water](https://github.com/icodeinpurple/icodeinpurple/wiki/Water-Puns)   **|**   [link2](google.com)
 ### footie footer
